@@ -41,7 +41,6 @@ La evaluación se reparte al 50% entre el coste promedio obtenido en producción
 ├── 05_produccion.ipynb           # Pipeline aplicado a cs_produccion + export final
 ├── cs_produccion1.csv            # Predicciones finales, Escenario 1
 ├── cs_produccion2.csv            # Predicciones finales, Escenario 2
-├── resumen_practica.tex          # Memoria en LaTeX
 ├── figs/                         # Gráficos exportados desde los notebooks (ver README)
 └── README.md
 ```
